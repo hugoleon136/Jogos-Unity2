@@ -1,0 +1,728 @@
+fileFormatVersion: 2
+guid: 11d358d5168543941907eab6a43b080d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4881185402260400026
+    second: fogoPNG_0
+  - first:
+      213: -9148789082261445958
+    second: fogoPNG_1
+  - first:
+      213: 8649683646459763518
+    second: fogoPNG_2
+  - first:
+      213: -4363577107926223606
+    second: fogoPNG_3
+  - first:
+      213: 30768017647929843
+    second: fogoPNG_4
+  - first:
+      213: -1822038232760073349
+    second: fogoPNG_5
+  - first:
+      213: 1402281572878558223
+    second: fogoPNG_6
+  - first:
+      213: -919742252341600188
+    second: fogoPNG_7
+  - first:
+      213: -4801956805544884718
+    second: fogoPNG_8
+  - first:
+      213: -6897367293254969042
+    second: fogoPNG_9
+  - first:
+      213: -2104168288431078941
+    second: fogoPNG_10
+  - first:
+      213: 4347494741933743055
+    second: fogoPNG_11
+  - first:
+      213: 6687901429582090244
+    second: fogoPNG_12
+  - first:
+      213: -74338569408456971
+    second: fogoPNG_13
+  - first:
+      213: 9206385170017168639
+    second: fogoPNG_14
+  - first:
+      213: 4869739092038003241
+    second: fogoPNG_15
+  - first:
+      213: 7173830197191753054
+    second: fogoPNG_16
+  - first:
+      213: 4201807952044018219
+    second: fogoPNG_17
+  - first:
+      213: 809709747748954550
+    second: fogoPNG_18
+  - first:
+      213: -6206852684331367905
+    second: fogoPNG_19
+  - first:
+      213: 2186136072721041691
+    second: fogoPNG_20
+  - first:
+      213: -7606053821858404489
+    second: fogoPNG_21
+  - first:
+      213: 8384037988321108740
+    second: fogoPNG_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fogoPNG_0
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 395
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668527ffcbb824cb0800000000000000
+      internalID: -4881185402260400026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_1
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 423
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2a5d25dc8f80180800000000000000
+      internalID: -9148789082261445958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_2
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 404
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b5dbec279d90870800000000000000
+      internalID: 8649683646459763518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_3
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 382
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05f7045db57173c0800000000000000
+      internalID: -4363577107926223606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_4
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 271
+        width: 73
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9095a595f4d6000800000000000000
+      internalID: 30768017647929843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_5
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 354
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73c72181e1d6b6e0800000000000000
+      internalID: -1822038232760073349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_6
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 366
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04a08239a7e57310800000000000000
+      internalID: 1402281572878558223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_7
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 271
+        width: 73
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440e2446b4b6c33f0800000000000000
+      internalID: -919742252341600188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_8
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 271
+        width: 73
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2164aba2ab50c5db0800000000000000
+      internalID: -4801956805544884718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_9
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 271
+        width: 73
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29d3289df0a740a0800000000000000
+      internalID: -6897367293254969042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_10
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 348
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e18c6c071e7cc2e0800000000000000
+      internalID: -2104168288431078941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_11
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 153
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbd6db0f67655c30800000000000000
+      internalID: 4347494741933743055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_12
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 141
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400511b8ae230dc50800000000000000
+      internalID: 6687901429582090244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_13
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 103
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f65c490775e7fef0800000000000000
+      internalID: -74338569408456971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_14
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 125
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc2c4cd886a3cf70800000000000000
+      internalID: 9206385170017168639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_15
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 141
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a22c937e9c49340800000000000000
+      internalID: 4869739092038003241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_16
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 36
+        width: 73
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5db5964e809e8360800000000000000
+      internalID: 7173830197191753054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_17
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 128
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2acefbf112df4a30800000000000000
+      internalID: 4201807952044018219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_18
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 36
+        width: 73
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b16fbdb9baac3b00800000000000000
+      internalID: 809709747748954550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_19
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 128
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12cf317e54dcd9a0800000000000000
+      internalID: -6206852684331367905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_20
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 36
+        width: 73
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19843dec27b65e10800000000000000
+      internalID: 2186136072721041691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_21
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 94
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777a0adf85ed17690800000000000000
+      internalID: -7606053821858404489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fogoPNG_22
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 37
+        width: 73
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403a24d31261a5470800000000000000
+      internalID: 8384037988321108740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 39d2163fc0215e8468627772cd88d719
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fogoPNG_0: -4881185402260400026
+      fogoPNG_1: -9148789082261445958
+      fogoPNG_10: -2104168288431078941
+      fogoPNG_11: 4347494741933743055
+      fogoPNG_12: 6687901429582090244
+      fogoPNG_13: -74338569408456971
+      fogoPNG_14: 9206385170017168639
+      fogoPNG_15: 4869739092038003241
+      fogoPNG_16: 7173830197191753054
+      fogoPNG_17: 4201807952044018219
+      fogoPNG_18: 809709747748954550
+      fogoPNG_19: -6206852684331367905
+      fogoPNG_2: 8649683646459763518
+      fogoPNG_20: 2186136072721041691
+      fogoPNG_21: -7606053821858404489
+      fogoPNG_22: 8384037988321108740
+      fogoPNG_3: -4363577107926223606
+      fogoPNG_4: 30768017647929843
+      fogoPNG_5: -1822038232760073349
+      fogoPNG_6: 1402281572878558223
+      fogoPNG_7: -919742252341600188
+      fogoPNG_8: -4801956805544884718
+      fogoPNG_9: -6897367293254969042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
